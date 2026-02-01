@@ -43,7 +43,4 @@ This masks true customer behavior and creates **revenue volatility risk**.
 - Business Insights
 
 ## 👤 Author
-Sarvesh  
-📍 India  
-📧 (add your email)  
-📞 (add phone if you want)
+Sarvesh Gaikwad
